@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 112" stroke-linecap="round" stroke-linejoin="round">
+  <title>West Gate of Peking University</title>
+  <defs>
+    <pattern id="tiles" width="5" height="30" patternUnits="userSpaceOnUse">
+      <path fill="#62676a" d="M0 0h5v30H0z"/>
+      <path stroke="#979898" stroke-width="1.4" d="M1 0v30"/>
+      <path stroke="#444a50" d="M4 0v30"/>
+    </pattern>
+    <pattern id="studs" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="3.5" cy="3.5" r="1" fill="#dfa65b"/>
+    </pattern>
+    <g id="wing">
+      <path fill="#a34935" d="M3 61h29v31H3z"/>
+      <path fill="#d0c9b9" d="M3 87h26v6H3z"/>
+      <path fill="#62676a" stroke="#41494d" stroke-width="2" d="M2 62l4-7h24v7z"/>
+      <path fill="#416762" d="M22 39h39v18H22z"/>
+      <path fill="none" stroke="#daba71" stroke-width="2" d="M23 44h36m-36 9h36M28 49h8l5-3 5 3h8"/>
+      <path fill="#7c3528" d="M23 55h39v36H23z"/>
+      <path fill="#b94d35" d="M25 56h6v34h-6zm29 0h6v34h-6z"/>
+      <path fill="#b04631" d="M34 60h17v30H34z"/>
+      <path stroke="#762e25" stroke-width="2" d="M42.5 60v29"/>
+      <path fill="#d1cabc" stroke="#817f77" stroke-width="1.3" d="M22 87h11v5H22zm29 0h11v5H51z"/>
+      <g stroke="#777873" stroke-width="1.5" fill="#d4cfc2">
+        <path d="M11 85h17v11H11zm-1-3h19v4H10zm0 13h19v3H10z"/>
+        <path d="M14 82q-4-6 1-11c-4-4 0-10 4-8 4-3 8 2 6 5l2 3-4 2 3 9z"/>
+        <path d="M16 74q3 0 3 7m3-6v6m-5 9h5"/>
+      </g>
+    </g>
+  </defs>
+  <path fill="#d5cfc3" stroke="#88857d" stroke-width="1.5" d="M25 90h118l10 10H15z"/>
+  <path stroke="#99978f" stroke-width="2" d="M25 94h118m-123 3h128M5 101h158"/>
+  <use href="#wing"/>
+  <use href="#wing" transform="translate(168) scale(-1 1)"/>
+  <path fill="#762e25" d="M61 51h46v39H61z"/>
+  <path fill="#ba4932" d="M64 55h40v35H64z"/>
+  <path fill="url(#studs)" d="M64 55h40v35H64z"/>
+  <path stroke="#722f24" stroke-width="2" d="M84 55v35"/>
+  <path fill="#dfb057" d="M78 70h4v5h-4zm8 0h4v5h-4z"/>
+  <path fill="url(#tiles)" stroke="#42494e" stroke-width="2.5" d="M35 15h98Q142 32 160 34q-9 8-34 8H42Q17 42 8 34q18-2 27-19Z"/>
+  <path fill="none" stroke="#484e51" stroke-width="4" d="M30 10q1 6 8 5h92q7 1 8-5M8 32q6 6 32 6h88q26 0 32-6"/>
+  <path fill="none" stroke="#a3a29a" stroke-width="2" d="M34 18h100M15 34l20-17m118 17-20-17"/>
+  <rect x="56" y="36" width="56" height="19" rx="1.5" fill="#222e31" stroke="#d9b36c" stroke-width="2"/>
+  <text x="84" y="50" text-anchor="middle" font-family="STKaiti, KaiTi, 'Songti SC', serif" font-size="12" font-weight="bold" fill="#ffe7aa">北京大学</text>
+</svg>
