@@ -172,8 +172,8 @@ mjx-container[display="true"] + br {
       
     </div>
   </header>
-  <div class="prose"><p><strong>一　注意力与编码</strong> · <a href="/2025/11/23/transformer-decoder-autoregression/">二　自回归生成</a>
-· <a href="/2026/05/17/transformer-position-embedding/">三　位置编码</a></p>
+  <div class="prose"><p><strong>一　注意力与编码</strong> · <a href="/2025/08/23/transformer-decoder-autoregression/">二　自回归生成</a>
+· <a href="/2025/11/17/transformer-position-embedding/">三　位置编码</a></p>
 <p>把“猫追狗”译成英文时，模型读到“追”，需要分清谁在追、追的是谁。我们先把句子切成三个词元（token）<code>猫｜追｜狗</code>，每个词元对应矩阵中的一行。真实的分词器可能切出不同的结果，这里只保留三行，方便手算。</p>
 <p><strong>“追”这一行，怎样从另外两行取回信息，又怎样保留它自己原有的信息？</strong>
 前半个问题由注意力回答，后半个问题要看完整的编码器层。</p>
@@ -327,11 +327,11 @@ dropout，便于比较两次前向计算。</p>
 维当作便于复核的例子，再根据验证结果和显存开销决定配置。</p>
 <p>下一篇保留“猫追狗”的三行编码结果，看看模型写出 <code>cats</code>
 后，如何利用它们预测 <code>chase</code>。</p>
-<p><strong>下一篇</strong>　<a href="/2025/11/23/transformer-decoder-autoregression/">Transformer（二）Decoder
+<p><strong>下一篇</strong>　<a href="/2025/08/23/transformer-decoder-autoregression/">Transformer（二）Decoder
 如何自回归生成文本</a></p>
 </div>
   <nav class="neighbors" aria-label="Related posts">
-    <a rel="prev" href="/2025/11/23/transformer-decoder-autoregression/">← Transformer（二）Decoder 如何自回归生成文本</a>
+    <a rel="prev" href="/2025/08/23/transformer-decoder-autoregression/">← Transformer（二）Decoder 如何自回归生成文本</a>
     <a rel="next" href="/2024/10/17/lightgbm/">LightGBM 的原理与优化 →</a>
   </nav>
 </article>
