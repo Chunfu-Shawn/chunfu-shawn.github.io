@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
-  <rect width="40" height="40" rx="8" fill="#f9f8f3"/>
-  <text x="4" y="31" font-family="Georgia,serif" font-weight="bold" font-size="33" fill="#24231f">C</text>
-  <circle cx="32" cy="29" r="3" fill="#b54f30"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CX">
+  <rect width="64" height="64" rx="13" fill="#f9f8f3"/>
+  <g fill="#11110f">
+    <path d="M28 13V25H25C24 19 22 16 19 16C14 16 13 23 13 32S15 48 20 48C24 48 27 45 29 39L32 40C30 48 26 52 19 52C9 52 3 44 3 32S10 12 20 12C24 12 26 13 28 13Z"/>
+    <path d="M27 13H40L48 27L55 13H61L51 32L61 51H50L43 37L36 51H30L40 32L33 20Q31 16 27 16Z"/>
+  </g>
 </svg>
